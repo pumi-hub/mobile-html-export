@@ -1,0 +1,4 @@
+interface:
+  display_name: "手机网页导出"
+  short_description: "将指定网页按手机触屏宽度保存为可离线查看的单文件 HTML"
+  default_prompt: "使用 $mobile-html-export 将此网页按 400 像素宽度导出为完整 HTML。"
