@@ -7,7 +7,7 @@
 使用 Node.js 22+ 和 Microsoft Edge。在 PowerShell 运行
 
 ```powershell
-git clone https://github.com/pumi-hub/stunning-sniffle.git "$HOME/.codex/skills/mobile-html-export"
+git clone https://github.com/pumi-hub/mobile-html-export.git "$HOME/.codex/skills/mobile-html-export"
 Set-Location "$HOME/.codex/skills/mobile-html-export"
 npm install --no-save playwright
 ```
